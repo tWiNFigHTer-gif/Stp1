@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+
+@theme {
+  --font-sans: 'Outfit', system-ui, -apple-system, sans-serif;
+  --color-brand-navy: #0B132B;
+  --color-brand-navy-light: #1C2541;
+  --color-brand-navy-slate: #3A506B;
+  --color-brand-orange: #FF4D00;
+  --color-brand-orange-hover: #E04300;
+  --color-brand-green: #10B981;
+  --color-brand-green-hover: #0D9488;
+}
+
+:root {
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #1C2541;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
